@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Attendance Check</h2>
+    <input id="a" placeholder="Attended">
+    <input id="t" placeholder="Total">
+    <button onclick="calc()">Check</button>
+    <p id="r"></p>
+
+    <script>
+        function calc() {
+            let p = (a.value / t.value) * 100;
+            r.innerText = p >= 35 ? "ELIGIBLE" : p >= 30 ? "WARNING" : "INELIGIBLE";
+        }
+    </script>
+</body>
+</html>
